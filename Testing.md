@@ -119,6 +119,7 @@ def test_addition_with_two_negative_numbers():
 ```
 
 # test fixture
+## setup
 as like unittest test fixture, pytest also supports test fixture. resources are passed as argument to test case, test runner will request for resource during runtime, resources are created by test fixtures.
 
 ```
@@ -129,4 +130,32 @@ def arithmatic_obj():
 def test_addition_with_two_positive_numbers(arithmatic_obj):
     arithmatic_obj.add(10, 20)
     assert 30 == arithmatic_obj.result
+```
+
+## teardown
+
+To add teardown, first define a method in source class( here it is clear()), then addfinalizer() to request, so that teardown happens at test completion stage.
+```
+@pytest.fixture
+def arithmatic_obj(request):
+    arith_matic = arithmatic()
+    def cleanup_arithmatic():
+        arith_matic.clear()
+    request.addfinalizer(cleanup_arithmatic)
+    return arith_matic
+
+def test_addition_with_two_positive_numbers(arithmatic_obj):
+    arithmatic_obj.add(10, 20)
+    assert 30 == arithmatic_obj.result
+```
+source class is in arithmatic_ops.py module, added here clear() method as shown below,
+```
+class arithmatic(object):
+    ...
+    ...
+    def clear(self):
+        """not required for this class, but this for demo
+        """
+        os.remove("C:\\dev\\test.txt")
+
 ```
