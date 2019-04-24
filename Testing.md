@@ -107,3 +107,26 @@ E           ZeroDivisionError: error:input 100 tries to get divided by 0
 ..\mathcalc\arith\arithmatic_ops.py:125: ZeroDivisionError
 ===================== 1 failed, 3 passed in 0.10 seconds ======================
 ```
+
+# skip test case
+it is possible to skip test case using `pytest.skip("comment")`
+```
+def test_addition_with_two_negative_numbers():
+    pytest.skip("WIP")
+    arith_matic = arithmatic()
+    arith_matic.add(-100, -20)
+    assert -110 == arith_matic.result
+```
+
+# test fixture
+as like unittest test fixture, pytest also supports test fixture. resources are passed as argument to test case, test runner will request for resource during runtime, resources are created by test fixtures.
+
+```
+@pytest.fixture
+def arithmatic_obj():
+    return arithmatic()
+
+def test_addition_with_two_positive_numbers(arithmatic_obj):
+    arithmatic_obj.add(10, 20)
+    assert 30 == arithmatic_obj.result
+```
