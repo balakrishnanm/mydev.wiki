@@ -52,7 +52,7 @@ tests_arithmatic_ops.py::test_division_with_divisor_as_zero PASSED       [100%]
 ========================== 3 passed in 0.08 seconds ===========================
 ```
 
-# output when test case failed
+# test case failure scenario
 
 Added below testcase, instead of ZeroDivisionError we kept it as KeyError to see how pytest throws error message,
 ```
