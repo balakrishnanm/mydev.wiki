@@ -51,3 +51,59 @@ tests_arithmatic_ops.py::test_division_with_divisor_as_zero PASSED       [100%]
 
 ========================== 3 passed in 0.08 seconds ===========================
 ```
+
+# output when test case failed
+
+Added below testcase, instead of ZeroDivisionError we kept it as KeyError to see how pytest throws error message,
+```
+def test_division_with_divisor_as_zero_KeyError():
+    arith_matic = arithmatic()
+    with pytest.raises(KeyError):
+        arith_matic.divide(100, 0)
+```
+
+Output : 
+```
+============================= test session starts =============================
+platform win32 -- Python 2.7.13, pytest-4.4.1, py-1.8.0, pluggy-0.9.0 -- C:\Python2.7.13\python.exe
+cachedir: .pytest_cache
+rootdir: C:\dev\pyproject
+collected 4 items                                                              
+
+tests_arithmatic_ops.py::test_addition_with_two_positive_numbers PASSED  [ 25%]
+tests_arithmatic_ops.py::test_division_with_one_positive_number_one_negative_number PASSED [ 50%]
+tests_arithmatic_ops.py::test_division_with_divisor_as_zero_ZeroDivisionError PASSED [ 75%]
+tests_arithmatic_ops.py::test_division_with_divisor_as_zero_KeyError FAILED [100%]
+
+================================== FAILURES ===================================
+_________________ test_division_with_divisor_as_zero_KeyError _________________
+
+    def test_division_with_divisor_as_zero_KeyError():
+        arith_matic = arithmatic()
+        with pytest.raises(KeyError):
+>           arith_matic.divide(100, 0)
+
+tests_arithmatic_ops.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <mathcalc.arith.arithmatic_ops.arithmatic object at 0x00000000060BB160>
+a = 100, b = 0
+
+    def divide(self, a, b):
+        """Do divide two numbers a & b
+    
+        :param a: ( Integer ) input number 1
+        :param b: ( Integer ) input number 2
+    
+        :return: result of division
+        :rtype: int.
+    
+        :raises ZeroDivisionError: raised when number gets divided by 0.
+        """
+        if b == 0:
+>           raise ZeroDivisionError("error:input {} tries to get divided by {}".format(a,b))
+E           ZeroDivisionError: error:input 100 tries to get divided by 0
+
+..\mathcalc\arith\arithmatic_ops.py:125: ZeroDivisionError
+===================== 1 failed, 3 passed in 0.10 seconds ======================
+```
