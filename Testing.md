@@ -1,7 +1,9 @@
-pytest gives better error message than unittest.
-very little syntax compared to unittest
-test cases(functions) should start with test_ keyword
+# Pytest
+* pytest gives better error message than unittest.
+* very little syntax compared to unittest
+* test cases(functions) should start with test_ keyword
 
+# Write test case
 sample test cases in pytest,
 
 ```
