@@ -159,3 +159,8 @@ class arithmatic(object):
         os.remove("C:\\dev\\test.txt")
 
 ```
+
+to see the list of fixtures available with pytest,
+```
+$ python.exe -m pytest --fixtures
+```
