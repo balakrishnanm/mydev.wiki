@@ -1,4 +1,5 @@
 # Pytest
+* supports unit testing and integration testing
 * pytest gives better error message than unittest.
 * very little syntax compared to unittest
 * test cases(functions) should start with test_ keyword
