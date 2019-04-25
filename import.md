@@ -1,4 +1,4 @@
-# sys.path contains PYTHONPATH environment variable 
+# sys.path contains paths from PYTHONPATH
 
 as sys.path includes PYTHONPATH contents, so you can add package path in PYTHONPATH variable.
 
