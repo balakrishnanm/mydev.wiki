@@ -29,3 +29,8 @@ nobody can explain better than this,
 
 http://kronosapiens.github.io/blog/2014/07/28/understanding-package-imports-in-python.html
 
+
+# have project path added in PYTHONPATH
+# 
+
+
