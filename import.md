@@ -1,12 +1,8 @@
-how import works!!
+# sys.path contains PYTHONPATH environment variable 
 
-http://kronosapiens.github.io/blog/2014/07/28/understanding-package-imports-in-python.html
+as sys.path includes PYTHONPATH contents, so you can add package path in PYTHONPATH variable.
 
-nobody can explain better than this.
-
-to have path added in sys.path,
-
-define PYTHONPATH variable and make it environment variable(by exporting it, remember if it is a SHELL variable, then it will not get added to sys.path )
+PYTHONPATH should be a environment variable(export it so that it becomes environment variable, remember if it is a SHELL variable, then it will not get added to sys.path )
 ```
 $ cat ~/.bashrc
 export PYTHONPATH="/usr/sap/ICB/home/dev/python-sampleproject/:/usr/sap/ICB/home/backend/"
