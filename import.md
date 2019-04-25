@@ -22,5 +22,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 ['', '/usr/sap/ICB/home/dev/python-sampleproject', '/usr/sap/ICB/home/backend', '/usr/lib/python27.zip', '/usr/lib64/python2.7', '/usr/lib64/python2.7/plat-linux2', '/usr/lib64/python2.7/lib-tk', '/usr/lib64/python2.7/lib-old', '/usr/lib64/python2.7/lib-dynload', '/root/.local/lib/python2.7/site-packages', '/usr/lib64/python2.7/site-packages', '/usr/local/lib64/python2.7/site-packages', '/usr/local/lib/python2.7/site-packages', '/usr/lib64/python2.7/site-packages/gtk-2.0', '/usr/lib/python2.7/site-packages']
 ```
 in above, you notice that PYTHONPATH( `'/usr/sap/ICB/home/dev/python-sampleproject', '/usr/sap/ICB/home/backend'`  ) are available in sys.path
+<br>
 Reference : 
 https://unix.stackexchange.com/questions/446741/pythonpath-and-sys-path-dont-seems-to-match
