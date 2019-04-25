@@ -19,5 +19,13 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 in above, you notice that PYTHONPATH( `'/usr/sap/ICB/home/dev/python-sampleproject', '/usr/sap/ICB/home/backend'`  ) are available in sys.path
 <br>
-Reference : 
+Reference :<br> 
 https://unix.stackexchange.com/questions/446741/pythonpath-and-sys-path-dont-seems-to-match
+
+
+# how import works 
+
+nobody can explain better than this,
+
+http://kronosapiens.github.io/blog/2014/07/28/understanding-package-imports-in-python.html
+
