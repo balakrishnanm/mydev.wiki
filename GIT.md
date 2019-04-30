@@ -15,7 +15,7 @@ version control is a system that records changes to your files or set of files o
 * compare changes and search through history
 * track files permissions, etc.,
 
-# basic git workflow : 
+### basic git workflow : 
 1. modify the files in your working directory
 1. you stage the files, adding snapshot of them to staging area
 1. you do a commit, which takes the files as they are in the staging area and stores that snapshot permanently to git repository.
@@ -26,31 +26,37 @@ version control is a system that records changes to your files or set of files o
 * GITHUB Wiki are the place to share long-form content about your project(how to use, design, manifestos, supported features,etc).
 
 # GITHUB Terminalogy :
-## Repository : 
+### Repository : 
 It is a storage space where you store your projects.This can be a directory or space on github. Local repo is on your machine and remote repo can point to elsewhere.
 
-## Clone : 
+### Clone : 
 * Copies an existing git repository from a remote source.
 * fetches all source code files and history to local machine.
 * creates a remotes connection called origin that point back to original repository.
 
-## Add and commit
+### Add and commit
 * `git add` to add changes in your working directory to staging area. Git will be include these changes during next commit.
 * `git commit` to commit saved changes to history
 * `git commit -am "<comment>"` to add and commit in one command.
 
-## Push
+### Push
 
 * Git push transfers commits from your local repository to remote repository.
 * if your repo diverged from remote repo's history, git will prevent the push ( --force option to overwrite history/commands in remote repo but be careful)
 
-## branch
+### branch
 
 * Branch is an isolated copy of your working environment and history
 * Commits are recorded in the history for the current branch
 * create and delete branches when needed.
 * master is also a branch.
  
+### fetch
+
+* use git fetch to grab commits from remote repository
+* these are stored as branches
+* you can review and use git merge to merge in to your repository
+
 
 
 
