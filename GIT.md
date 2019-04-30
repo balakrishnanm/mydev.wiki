@@ -61,8 +61,20 @@ It is a storage space where you store your projects.This can be a directory or s
 * way of taking one branch and merging its history/commits to another branch
 * if git unable to merge two files it will stop, you need to manually resolve a merge conflict
 
-### pull
+### pull request
 * git fetch and merge in one command
+* a way to notify others that a branch is ready to review
+* pull request provides collaborators with the ability to discuss and make comments about changed code.
+* usually the branch is then merged with another branch (master/central and is discarded.
+
+### Head
+
+Head is a simply a reference to the top of the branch nothing but currently checked out commit.
+
+### UpStream
+
+The original remote repository from which you cloned is often referred as upstream.
+
 
 
 
