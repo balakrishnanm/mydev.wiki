@@ -7,6 +7,14 @@ GIT is a version control system that was started by Linus torvalds.
 
 version control is a system that records changes to your files or set of files over time so that you can recall specific version later.
 
+### version control provides : 
+* add files to version control
+* track changes
+* revert files to previous state(rollback)
+* label and tag
+* compare changes and search through history
+* track files permissions, etc.,
+
 # basic git workflow : 
 1. modify the files in your working directory
 1. you stage the files, adding snapshot of them to staging area
@@ -16,6 +24,35 @@ version control is a system that records changes to your files or set of files o
 * Web based hosting service for version control using git. 
 * This offers both private and free repositories on the same account.
 * GITHUB Wiki are the place to share long-form content about your project(how to use, design, manifestos, supported features,etc).
+
+# GITHUB Terminalogy :
+## Repository : 
+It is a storage space where you store your projects.This can be a directory or space on github. Local repo is on your machine and remote repo can point to elsewhere.
+
+## Clone : 
+* Copies an existing git repository from a remote source.
+* fetches all source code files and history to local machine.
+* creates a remotes connection called origin that point back to original repository.
+
+## Add and commit
+* `git add` to add changes in your working directory to staging area. Git will be include these changes during next commit.
+* `git commit` to commit saved changes to history
+* `git commit -am "<comment>"` to add and commit in one command.
+
+## Push
+
+* Git push transfers commits from your local repository to remote repository.
+* if your repo diverged from remote repo's history, git will prevent the push ( --force option to overwrite history/commands in remote repo but be careful)
+
+## branch
+
+* Branch is an isolated copy of your working environment and history
+* Commits are recorded in the history for the current branch
+* create and delete branches when needed.
+* master is also a branch.
+ 
+
+
 
 
 
