@@ -57,6 +57,13 @@ It is a storage space where you store your projects.This can be a directory or s
 * these are stored as branches
 * you can review and use git merge to merge in to your repository
 
+### merge
+* way of taking one branch and merging its history/commits to another branch
+* if git unable to merge two files it will stop, you need to manually resolve a merge conflict
+
+### pull
+* git fetch and merge in one command
+
 
 
 
